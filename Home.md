@@ -1,5 +1,5 @@
 Docker 基础与实战笔记
-一、用指令
+一、常用指令
 
 1、镜像查找：docker search XXX
 2、镜像拉取：docker pull XXX
