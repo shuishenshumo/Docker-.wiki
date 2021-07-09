@@ -1,18 +1,19 @@
 Docker 基础与实战笔记
-一、	常用指令
-1、	镜像查找：docker search XXX
-2、	镜像拉取：docker pull XXX
-3、	镜像查看：docker images
-4、	容器运行：docker run -i –t –-name <容器名称> <镜像名称> /bin/bash
-5、	容器启动：docker start <容器名称>
-6、	容器重启：docker restart <容器名称>
-7、	连接正在运行的容器：docker attach <容器名称>
-8、	终止容器：在容器内部：输入exit或者ctrl+D。在容器外部使用：docker stop <容器名称>
-9、	从外部运行容器内的命令：docker exec <容器名称> <命令> <形式参数>（该命令需容器处于运行状态）
-10、	删除已创建的容器：docker rm <容器名称>
-11、	删除镜像：docker rmi <镜像名称>:<标签>
+一、用指令
 
-二、	Dockerfile示例及说明
+1、镜像查找：docker search XXX
+2、镜像拉取：docker pull XXX
+3、镜像查看：docker images
+4、容器运行：docker run -i –t –-name <容器名称> <镜像名称> /bin/bash
+5、容器启动：docker start <容器名称>
+6、容器重启：docker restart <容器名称>
+7、连接正在运行的容器：docker attach <容器名称>
+8、终止容器：在容器内部：输入exit或者ctrl+D。在容器外部使用：docker stop <容器名称>
+9、从外部运行容器内的命令：docker exec <容器名称> <命令> <形式参数>（该命令需容器处于运行状态）
+10、删除已创建的容器：docker rm <容器名称>
+11、删除镜像：docker rmi <镜像名称>:<标签>
+
+二、Dockerfile示例及说明
 Docker新镜像的创建依赖于dockerfile和一个已有的基础镜像。一个标准的dockerfile文件格式如下：
 FROM ubuntu:14.04
 MAINTAINER Foo Bar <foo@bar.com>
